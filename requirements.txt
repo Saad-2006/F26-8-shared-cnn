@@ -1,0 +1,9 @@
+# Kaggle runs used torch 2.11.0+cu130 and torchvision 0.26.0+cu130 on a Tesla T4.
+# The demo was tested on a laptop CPU with torch 2.8.0 and torchvision 0.23.0.
+torch>=2.4
+torchvision>=0.19
+numpy
+pandas
+scikit-learn
+matplotlib
+pillow

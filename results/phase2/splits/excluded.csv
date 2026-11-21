@@ -1,0 +1,7 @@
+image_id,domain,reason
+ISIC_0024366,skin,exact_duplicate
+ISIC_0024777,skin,exact_duplicate
+train/Bus/002810_17.jpg,vehicle,near_duplicate_label_clash
+train/Car/001018_03.jpg,vehicle,near_duplicate_label_clash
+train/Truck/001046_01.jpg,vehicle,near_duplicate_label_clash
+train/Truck/002814_18.jpg,vehicle,near_duplicate_label_clash

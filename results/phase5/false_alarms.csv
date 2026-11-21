@@ -1,0 +1,5 @@
+split,model,akiec,bcc,bkl,df,mel,nv,vasc
+val,A,23,33,67,7,122,69,6
+val,B,13,21,87,11,117,72,14
+test,A,12,27,53,4,78,55,3
+test,B,13,18,65,14,87,61,7

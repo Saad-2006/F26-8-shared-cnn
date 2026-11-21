@@ -1,0 +1,26 @@
+{
+  "seed": 42,
+  "epochs": 12,
+  "steps_per_epoch": 152,
+  "batch": {
+    "skin": 46,
+    "vehicle": 64
+  },
+  "optimizer": "AdamW",
+  "lr_pretrained": 0.0001,
+  "lr_head": 0.001,
+  "weight_decay": 0.01,
+  "schedule": "linear warmup for 1 epoch, then cosine decay to zero, stepped every batch",
+  "loss": "cross-entropy with Phase 2 class weights; Experiment B adds the two domain losses with equal weight",
+  "joint_training": "every step: one skin batch and one vehicle batch; B sends both through the shared trunk in one pass",
+  "selection": "A: each model's best validation macro-F1 epoch; B: best mean of the two domains' macro-F1",
+  "weights": "IMAGENET1K_V1",
+  "mixed_precision": true,
+  "channels_last": true,
+  "cache_shorter_side": 256,
+  "device": "Tesla T4",
+  "torch": "2.11.0+cu130",
+  "torchvision": "0.26.0+cu130",
+  "cuda": "13.0",
+  "quick": false
+}

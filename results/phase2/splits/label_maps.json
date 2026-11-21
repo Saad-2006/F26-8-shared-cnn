@@ -1,0 +1,17 @@
+{
+  "skin": {
+    "akiec": 0,
+    "bcc": 1,
+    "bkl": 2,
+    "df": 3,
+    "mel": 4,
+    "nv": 5,
+    "vasc": 6
+  },
+  "vehicle": {
+    "Bus": 0,
+    "Car": 1,
+    "Motorcycle": 2,
+    "Truck": 3
+  }
+}

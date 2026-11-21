@@ -1,0 +1,11 @@
+claim,measured outcome holds
+Audit 1: every Phase 3/4 headline number and all bootstrap draws reproduce from stored files,True
+Audit 2: reloaded checkpoints reproduce Phase 3's stored validation predictions,True
+Skin gap is not one class: interval stays below 0 when any single class is removed,True
+Vehicle 'no difference' survives removing any single class,False
+B raises more df/vasc false alarms than A on BOTH splits and is less confident everywhere,True
+B's joint epoch choice did not cost skin anything on validation,True
+BatchNorm 1: B's stored statistics are a blend near the 0.42 skin share,True
+BatchNorm 2: skin features fit B's shared statistics worse than vehicle features do,True
+BatchNorm 3: the extra skin mismatch comes from sharing (A and unshared stems lower),True
+Drift: B's shared trunk lies between A-vehicle and A-skin (vehicle task holds it near ImageNet),False

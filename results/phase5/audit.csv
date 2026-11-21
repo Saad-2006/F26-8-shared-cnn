@@ -1,0 +1,53 @@
+item,reported,recomputed,difference,tolerance,match
+Phase 3 val macro_f1 A skin,0.6934703439886827,0.6934703439886827,0.0,0.001,True
+Phase 3 val bal_acc A skin,0.7397312867969339,0.7397312867969339,0.0,0.001,True
+Phase 3 val acc A skin,0.7879377431906615,0.7879377431906615,0.0,0.001,True
+Phase 3 val macro_f1 A vehicle,0.9277200329425944,0.9277200329425943,1.1102230246251565e-16,0.001,True
+Phase 3 val bal_acc A vehicle,0.9218969790521124,0.9218969790521124,0.0,0.001,True
+Phase 3 val acc A vehicle,0.9377394636015326,0.9377394636015326,0.0,0.001,True
+Phase 3 val macro_f1 B skin,0.6720192450754023,0.6720192450754023,0.0,0.001,True
+Phase 3 val bal_acc B skin,0.7342731533640794,0.7342731533640794,0.0,0.001,True
+Phase 3 val acc B skin,0.7827496757457847,0.7827496757457847,0.0,0.001,True
+Phase 3 val macro_f1 B vehicle,0.9208067455948292,0.9208067455948292,0.0,0.001,True
+Phase 3 val bal_acc B vehicle,0.9147690859332056,0.9147690859332055,1.1102230246251565e-16,0.001,True
+Phase 3 val acc B vehicle,0.9329501915708812,0.9329501915708812,0.0,0.001,True
+Phase 4 test macro_f1 A skin,0.77,77.0,0.0,1e-09,True
+Phase 4 test bal_acc A skin,0.79,79.0,0.0,1e-09,True
+Phase 4 test acc A skin,0.8420000000000001,84.2,1.1102230246251565e-16,1e-09,True
+Phase 4 test auc A skin,0.975,97.5,0.0,0.001000001,True
+Phase 4 test macro_f1 A vehicle,0.919,91.9,0.0,1e-09,True
+Phase 4 test bal_acc A vehicle,0.9109999999999999,91.1,1.1102230246251565e-16,1e-09,True
+Phase 4 test acc A vehicle,0.9279999999999999,92.8,1.1102230246251565e-16,1e-09,True
+Phase 4 test auc A vehicle,0.986,98.5,0.0010000000000000009,0.001000001,True
+Phase 4 test macro_f1 B skin,0.698,69.8,0.0,1e-09,True
+Phase 4 test bal_acc B skin,0.732,73.2,0.0,1e-09,True
+Phase 4 test acc B skin,0.8190000000000001,81.9,1.1102230246251565e-16,1e-09,True
+Phase 4 test auc B skin,0.9690000000000001,96.9,1.1102230246251565e-16,0.001000001,True
+Phase 4 test macro_f1 B vehicle,0.912,91.2,0.0,1e-09,True
+Phase 4 test bal_acc B vehicle,0.902,90.2,0.0,1e-09,True
+Phase 4 test acc B vehicle,0.922,92.2,0.0,1e-09,True
+Phase 4 test auc B vehicle,0.986,98.6,0.0,0.001000001,True
+Phase 4 count melAsNv A,32/172,32/172,0.0,0.0,True
+Phase 4 count vascFalse A,3,3,0.0,0.0,True
+Phase 4 count truckAsCar A,55/307,55/307,0.0,0.0,True
+Phase 4 count melRecall A,71.5,71.5,0.0,0.0,True
+Phase 4 count melAsNv B,41/172,41/172,0.0,0.0,True
+Phase 4 count vascFalse B,7,7,0.0,0.0,True
+Phase 4 count truckAsCar B,68/307,68/307,0.0,0.0,True
+Phase 4 count melRecall B,65.7,65.7,0.0,0.0,True
+"Phase 4 bootstrap: all 10,000 skin macro_f1 draws (max difference)",0.0,9.8879238130678e-17,9.8879238130678e-17,1e-09,True
+Phase 4 bootstrap 95% CI lo skin macro_f1,-0.11599999999999999,$-$11.6,1.3877787807814457e-17,1e-09,True
+Phase 4 bootstrap 95% CI hi skin macro_f1,-0.031,$-$3.1,0.0,1e-09,True
+"Phase 4 bootstrap: all 10,000 skin bal_acc draws (max difference)",0.0,9.8879238130678e-17,9.8879238130678e-17,1e-09,True
+Phase 4 bootstrap 95% CI lo skin bal_acc,-0.111,$-$11.1,0.0,1e-09,True
+Phase 4 bootstrap 95% CI hi skin bal_acc,-0.009000000000000001,$-$0.9,1.734723475976807e-18,1e-09,True
+"Phase 4 bootstrap: all 10,000 vehicle macro_f1 draws (max difference)",0.0,9.985502008591496e-17,9.985502008591496e-17,1e-09,True
+Phase 4 bootstrap 95% CI lo vehicle macro_f1,-0.018000000000000002,$-$1.8,3.469446951953614e-18,1e-09,True
+Phase 4 bootstrap 95% CI hi vehicle macro_f1,0.002,$+$0.2,0.0,1e-09,True
+"Phase 4 bootstrap: all 10,000 vehicle bal_acc draws (max difference)",0.0,9.985502008591496e-17,9.985502008591496e-17,1e-09,True
+Phase 4 bootstrap 95% CI lo vehicle bal_acc,-0.02,$-$2.0,0.0,1e-09,True
+Phase 4 bootstrap 95% CI hi vehicle bal_acc,0.001,$+$0.1,0.0,1e-09,True
+Phase 3 val predictions re-generated A skin (share same class),1.0,1.0,0.0,0.005,True
+Phase 3 val predictions re-generated A vehicle (share same class),1.0,1.0,0.0,0.005,True
+Phase 3 val predictions re-generated B skin (share same class),1.0,0.99935,0.0006485084306095956,0.005,True
+Phase 3 val predictions re-generated B vehicle (share same class),1.0,1.0,0.0,0.005,True
