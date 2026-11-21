@@ -9,3 +9,4 @@ matplotlib
 pillow
 gradio==4.44.1          # newest Gradio that still supports Python 3.9
 huggingface_hub<1.0     # Gradio 4 needs the pre-1.0 API
+pydantic==2.10.6        # Gradio 4.44 crashes with pydantic 2.11+
