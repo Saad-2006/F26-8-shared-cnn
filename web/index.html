@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>F26-8 Sketchbook</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <a class="wordmark" href="#cover">F26<span>–</span>8 <em>sketchbook</em></a>
+  <nav>
+    <a href="#cover">Cover</a>
+    <a href="#report">Report</a>
+    <a href="#lab">Model lab</a>
+  </nav>
+</header>
+
+<!-- 1. Cover -->
+<section id="cover" class="cover">
+  <div class="cover-text">
+    <p class="eyebrow">AI2002 Artificial Intelligence · FAST-NU Lahore · Fall 2026 · Track B</p>
+    <h1>One network, <em>two worlds</em></h1>
+    <p class="lede">Evaluating shared-parameter CNN learning across heterogeneous visual domains:
+      a comparative study of skin lesion and vehicle classification.</p>
+
+    <dl class="facts" id="facts"></dl>
+
+    <div class="team">
+      <p class="eyebrow">Group 8 · BSE-5A</p>
+      <ul>
+        <li>Saad Mehmood <span>24L-3050 · lead</span></li>
+        <li>Suleman Ahmad <span>24L-3072</span></li>
+        <li>Ahmad Akhtar <span>24L-3031</span></li>
+        <li>Hanzala Siddique <span>24L-3054</span></li>
+        <li>M. Moiz Dil <span>24L-3011</span></li>
+      </ul>
+      <p class="instructor">Course instructor: Dr. Hajra Waheed</p>
+    </div>
+
+    <div class="actions">
+      <a class="btn" href="#report">Open the sketchbook</a>
+      <a class="btn ghost" href="#lab">Try the models</a>
+    </div>
+  </div>
+
+  <a class="closed-book" href="#report" aria-label="Open the report">
+    <div class="closed-book-label">
+      <p class="eyebrow">Final technical report</p>
+      <svg viewBox="0 0 240 130" class="sketch" aria-hidden="true">
+        <!-- the idea of Experiment B, drawn in ink: two stems, one shared trunk, two heads -->
+        <rect x="6" y="22" width="44" height="26" rx="5" class="skin"/>
+        <rect x="6" y="82" width="44" height="26" rx="5" class="veh"/>
+        <rect x="82" y="16" width="76" height="98" rx="8" class="trunk"/>
+        <rect x="190" y="22" width="44" height="26" rx="5" class="skin"/>
+        <rect x="190" y="82" width="44" height="26" rx="5" class="veh"/>
+        <path d="M50 35 C66 35 66 40 82 40 M50 95 C66 95 66 90 82 90 M158 40 C174 40 174 35 190 35 M158 90 C174 90 174 95 190 95"/>
+        <text x="120" y="62">shared</text><text x="120" y="78">trunk</text>
+      </svg>
+      <p class="book-title">Shared vs separate</p>
+      <p class="book-sub">Group F26-8</p>
+    </div>
+  </a>
+</section>
+
+<!-- 2. The report as a sketchbook -->
+<section id="report" class="report">
+  <div class="section-head">
+    <p class="eyebrow">The sketchbook</p>
+    <h2>Read the <em>final report</em></h2>
+    <p>Drag a page corner, click a page or use the arrow keys to turn. Switch on the loupe to read the small print.</p>
+  </div>
+
+  <ol class="toc" id="toc"></ol>
+
+  <div class="desk">
+    <div class="book-wrap">
+      <div id="book">
+        <div class="page hard front" data-density="hard">
+          <div class="hard-inner">
+            <p class="eyebrow">AI2002 · Group F26-8</p>
+            <p class="book-title">One network, <em>two worlds</em></p>
+            <p class="book-sub">Final technical report</p>
+          </div>
+        </div>
+        <!-- report pages are added here by app.js -->
+        <div class="page hard back" data-density="hard">
+          <div class="hard-inner">
+            <p class="book-sub">FAST-NU Lahore · Fall 2026</p>
+          </div>
+        </div>
+      </div>
+      <div class="loupe-shield" id="shield"></div>
+      <div class="lens" id="lens"></div>
+    </div>
+  </div>
+
+  <div class="controls">
+    <button class="icon-btn" id="prev" aria-label="Previous page">←</button>
+    <span id="counter">Cover</span>
+    <button class="icon-btn" id="next" aria-label="Next page">→</button>
+    <button class="chip" id="loupe" aria-pressed="false">Loupe off</button>
+    <a class="chip" href="report/F26-8.pdf" target="_blank" rel="noopener">Open PDF</a>
+  </div>
+</section>
+
+<!-- 3. Model lab -->
+<section id="lab" class="lab">
+  <div class="section-head">
+    <p class="eyebrow">Model lab</p>
+    <h2>Ask <em>both</em> models</h2>
+    <p>Pick a pinned sample or drop in your own image, tell the models which domain it is from, and compare
+      Experiment A (two separate ResNet50s) with Experiment B (one shared trunk). Everything runs on this computer.</p>
+  </div>
+
+  <div class="lab-grid">
+    <div class="specimen">
+      <div class="segmented" role="radiogroup" aria-label="Domain">
+        <button role="radio" aria-checked="true" data-domain="skin">Skin lesion</button>
+        <button role="radio" aria-checked="false" data-domain="vehicle">Vehicle</button>
+      </div>
+
+      <label class="dropzone" id="dropzone">
+        <input type="file" id="file" accept="image/*" hidden>
+        <img id="preview" alt="" hidden>
+        <span class="drop-hint" id="drop-hint">Drop an image here<br><em>or click to choose one</em></span>
+      </label>
+      <p class="truth" id="truth"></p>
+
+      <p class="eyebrow pinned-title">Pinned samples · validation images</p>
+      <div class="pinned" id="pinned"></div>
+    </div>
+
+    <div class="sheets">
+      <div class="stamp" id="stamp" hidden></div>
+      <article class="sheet" id="sheet-A">
+        <p class="eyebrow">Experiment A</p>
+        <h3>Two separate networks</h3>
+        <p class="verdict" id="top-A">—</p>
+        <ul class="bars" id="bars-A"></ul>
+      </article>
+      <article class="sheet shared" id="sheet-B">
+        <p class="eyebrow">Experiment B</p>
+        <h3>One shared trunk</h3>
+        <p class="verdict" id="top-B">—</p>
+        <ul class="bars" id="bars-B"></ul>
+      </article>
+    </div>
+  </div>
+
+  <p class="fine-print">Research prototype for a university project, <strong>not a medical tool</strong>.
+    The models only know their classes (7 skin lesion types, 4 vehicle types) and expect dermoscopy close-ups for skin;
+    any other image is still forced into one of those classes.</p>
+</section>
+
+<footer class="footer">
+  <p>Group F26-8 · AI2002 Artificial Intelligence · FAST-NU Lahore · Fall 2026</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/page-flip@2.0.7/dist/js/page-flip.browser.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

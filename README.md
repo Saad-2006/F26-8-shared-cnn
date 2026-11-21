@@ -62,10 +62,11 @@ Each file holds `{"model": state_dict, "epoch": chosen epoch}`; `demo.py` shows 
 
 ## Usage
 
-**Web app (CPU):** upload an image or pick a sample, choose skin or vehicle, and see A's and B's predictions
-side by side, with a badge when they disagree. A second tab summarises the project and its results.
+**Web app (CPU):** a sketchbook-style site with three parts: a cover with the team and headline results, the
+final report as a flip book (page turns, section index, magnifying loupe), and a model lab where you upload an image
+or pick a sample, choose skin or vehicle, and see A's and B's predictions side by side with an agree/disagree stamp.
 ```bash
-python app.py        # then open http://127.0.0.1:7860 in a browser
+python app.py        # opens http://127.0.0.1:8000 in your browser; Ctrl+C to stop
 ```
 
 **Command-line demo (CPU, a few seconds):** A and B side by side on the sample images in `demo/samples/`. These are **validation**
@@ -101,9 +102,10 @@ digits; the stored predictions in `results/` are the ones every report number wa
 ## Repository map
 
 ```
-app.py       web interface: A vs B on any image (needs models/)
+app.py       web app server: report flip book + model lab (needs models/)
+web/         the web app's page, style, script and rendered report pages
 demo.py      the same comparison on the command line
-demo/        sample validation images and the architecture figure
+demo/        sample validation images
 notebooks/   executed Kaggle notebooks, one per phase (outputs included)
 generators/  scripts that build notebooks 2-4
 results/     every stored output the reports quote (splits, logs, predictions, bootstrap draws, generated numbers, figures)
