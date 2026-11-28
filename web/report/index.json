@@ -1,41 +1,45 @@
 {
- "pages": 12,
+ "pages": 14,
  "sections": [
   {
    "title": "Introduction and Summary",
    "page": 1
   },
   {
-   "title": "Data and Preprocessing",
+   "title": "Related Work and Our Starting Point",
    "page": 2
+  },
+  {
+   "title": "Data and Preprocessing",
+   "page": 3
   },
   {
    "title": "Methodology and Architecture",
-   "page": 2
-  },
-  {
-   "title": "Implementation and Workflow",
    "page": 4
   },
   {
-   "title": "Results and Evaluation Summary",
+   "title": "Implementation and Workflow",
    "page": 6
   },
   {
+   "title": "Results and Evaluation Summary",
+   "page": 7
+  },
+  {
    "title": "Error Analysis and Key Insights",
-   "page": 8
+   "page": 9
   },
   {
    "title": "Challenges Faced",
-   "page": 10
+   "page": 11
   },
   {
-   "title": "Limitations and Future Work",
-   "page": 11
+   "title": "Conclusion and Open Problems",
+   "page": 12
   },
   {
    "title": "Running the Code and Reproducing the Results",
-   "page": 11
+   "page": 12
   }
  ]
 }
