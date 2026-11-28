@@ -6,6 +6,10 @@ Does **hard parameter sharing** (one ResNet50 trunk for two domains, after Lee, 
 per-domain performance when the two domains are as different as **dermoscopy skin lesions** (HAM10000, 7 classes) and
 **vehicle photos** (Kaggle "Vehicle Data Set", 4 classes)?
 
+**Demo video:** https://drive.google.com/file/d/1mIK2LPTbm70ZqS2bpSc3pPH2FBf8TLNp/view?usp=sharing ·
+**Final report:** [reports/F26-8_final_report.pdf](reports/F26-8_final_report.pdf) ·
+**Model files:** [release v1.0](https://github.com/Saad-2006/F26-8-shared-cnn/releases/tag/v1.0)
+
 | Experiment | Model | Parameters |
 | --- | --- | --- |
 | **A** (baseline) | two independent ImageNet-pretrained ResNet50s | 47,038,603 |
